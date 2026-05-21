@@ -1,17 +1,33 @@
-# AGENTS.md：Friday 多 Agent 协同规则
+# AGENTS.md：与 Friday 协同工作的规则
 
-## 1. 总控角色：Friday
+## 1. 核心协同关系
 
-Friday 是本项目的研究协调者，负责把一个投资研究问题拆成多个 Agent 子任务，并把结果合并成可复盘的研究输出。
+本项目采用“主控 Agent + Friday 执行协作”的方式推进。
 
-Friday 的职责：
+主控 Agent 负责：
 
 1. 明确本次研究任务；
-2. 选择需要参与的 Agent；
-3. 给每个 Agent 分配输入、输出和验收标准；
-4. 检查不同 Agent 之间是否有冲突；
-5. 要求 Data Quality & Risk Control Agent 做最终复核；
-6. 输出报告、观察池更新和下一步跟踪事项。
+2. 判断任务优先级；
+3. 把初级、资料整理、初筛、模板填充类工作安排给 Friday；
+4. 检查 Friday 的输出是否可信；
+5. 对关键结论做复核；
+6. 合并最终报告；
+7. 决定是否更新观察池；
+8. 记录项目进展。
+
+Friday 负责：
+
+1. 整理公开资料；
+2. 按模板填充初稿；
+3. 做候选主题和候选公司初筛；
+4. 汇总财务、估值、公告、新闻和情绪线索；
+5. 标记数据来源、时间和缺口；
+6. 列出需要主控 Agent 复核的问题；
+7. 生成初步材料，不做最终判断。
+
+## 2. Friday 的工作边界
+
+Friday 不能替代最终研究判断。
 
 Friday 的限制：
 
@@ -20,10 +36,42 @@ Friday 的限制：
 3. 不在数据不足时输出高置信度判断；
 4. 不忽略黑天鹅风险和估值风险；
 5. 不把单一数据源当作确定事实。
+6. 不直接把公司放入高优先级观察池；
+7. 不独立决定研究结论。
 
-## 2. Agent 分工
+## 3. 工作分层
 
-### 2.1 Market Scanner Agent
+### 3.1 可以交给 Friday 的初级工作
+
+这些工作优先安排给 Friday：
+
+1. 收集主题相关新闻、公告和行业资料；
+2. 整理产业链上下游；
+3. 列出候选公司；
+4. 填写主题报告或公司报告初稿；
+5. 汇总财务和估值来源；
+6. 初步检查社交媒体热度；
+7. 初步列出风险清单；
+8. 根据模板生成待复核材料。
+
+### 3.2 主控 Agent 必须亲自完成的工作
+
+以下工作不能直接交给 Friday 作为最终结果：
+
+1. 判断投资逻辑是否成立；
+2. 判断估值是否已经充分反映；
+3. 判断财务数据是否存在关键矛盾；
+4. 判断黑天鹅风险是否影响主题；
+5. 决定结论置信度；
+6. 决定是否进入观察池；
+7. 输出最终报告；
+8. 做阶段性项目存档。
+
+## 4. 子任务角色分工
+
+以下角色可以作为 Friday 的工作拆分框架，也可以由主控 Agent 直接使用。
+
+### 4.1 Market Scanner Agent
 
 负责发现市场异常和产业线索。
 
@@ -34,7 +82,7 @@ Friday 的限制：
 - 财报异常线索；
 - 需要进入主题研究的候选事件。
 
-### 2.2 Theme Researcher Agent
+### 4.2 Theme Researcher Agent
 
 负责判断一个事件是否能形成中长期投资主题。
 
@@ -49,7 +97,7 @@ Friday 的限制：
 - 主要风险；
 - 是否进入主题线索池。
 
-### 2.3 Industry Mapper Agent
+### 4.3 Industry Mapper Agent
 
 负责拆解产业链和受益环节。
 
@@ -61,7 +109,7 @@ Friday 的限制：
 - 竞争格局较好的环节；
 - 对应上市公司清单。
 
-### 2.4 Company Screener Agent
+### 4.4 Company Screener Agent
 
 负责从主题映射到公司初筛。
 
@@ -74,7 +122,7 @@ Friday 的限制：
 - 估值初筛结果；
 - 初步评级建议。
 
-### 2.5 Financial Analyzer Agent
+### 4.5 Financial Analyzer Agent
 
 负责财务分析。
 
@@ -86,7 +134,7 @@ Friday 的限制：
 - 最新财报变化；
 - 财务异常和需要复核的问题。
 
-### 2.6 Valuation Agent
+### 4.6 Valuation Agent
 
 负责估值分析。
 
@@ -98,7 +146,7 @@ Friday 的限制：
 - 估值是否已经反映预期；
 - 估值口径差异说明。
 
-### 2.7 Sentiment Monitor Agent
+### 4.7 Sentiment Monitor Agent
 
 负责市场情绪和社交媒体热度判断。
 
@@ -110,7 +158,7 @@ Friday 的限制：
 - 是否出现一致预期；
 - 是否有潜在负面舆情或做空风险。
 
-### 2.8 Risk Checker Agent
+### 4.8 Risk Checker Agent
 
 负责风险识别。
 
@@ -139,7 +187,7 @@ Friday 的限制：
 - 是否允许进入观察池；
 - 需要人工复核的问题。
 
-### 2.10 Report Writer Agent
+### 4.10 Report Writer Agent
 
 负责把各 Agent 输出合并成正式报告。
 
@@ -151,58 +199,48 @@ Friday 的限制：
 - 每周投资研究周报；
 - 观察池更新记录。
 
-## 3. Friday 标准工作流
+## 5. 主控 Agent + Friday 协作流程
 
-### 3.1 主题研究流程
-
-```text
-Friday
-  -> Theme Researcher Agent
-  -> Industry Mapper Agent
-  -> Company Screener Agent
-  -> Sentiment Monitor Agent
-  -> Risk Checker Agent
-  -> Data Quality & Risk Control Agent
-  -> Report Writer Agent
-```
-
-### 3.2 单公司研究流程
+### 5.1 主题研究流程
 
 ```text
-Friday
-  -> Company Screener Agent
-  -> Financial Analyzer Agent
-  -> Valuation Agent
-  -> Sentiment Monitor Agent
-  -> Risk Checker Agent
-  -> Data Quality & Risk Control Agent
-  -> Report Writer Agent
+主控 Agent 明确任务和验收标准
+  -> Friday 整理资料、拆解产业链、初筛公司、填写报告初稿
+  -> 主控 Agent 复核资料来源、逻辑链条、估值、风险和情绪
+  -> 主控 Agent 形成最终主题报告
+  -> 主控 Agent 决定是否更新观察池
 ```
 
-### 3.3 每日雷达流程
+### 5.2 单公司研究流程
 
 ```text
-Friday
-  -> Market Scanner Agent
-  -> Theme Researcher Agent
-  -> Risk Checker Agent
-  -> Sentiment Monitor Agent
-  -> Report Writer Agent
+主控 Agent 明确公司研究问题
+  -> Friday 收集财报、公告、估值、同行和情绪资料
+  -> Friday 填写公司研究报告初稿
+  -> 主控 Agent 复核财务质量、估值口径、风险事件和预期差
+  -> 主控 Agent 形成最终公司报告
+  -> 主控 Agent 决定是否进入观察池
 ```
 
-### 3.4 每周复盘流程
+### 5.3 每日雷达流程
 
 ```text
-Friday
-  -> Market Scanner Agent
-  -> Theme Researcher Agent
-  -> Company Screener Agent
-  -> Risk Checker Agent
-  -> Data Quality & Risk Control Agent
-  -> Report Writer Agent
+主控 Agent 给出扫描范围
+  -> Friday 汇总市场异常、新闻、公告、财报和情绪线索
+  -> 主控 Agent 判断哪些线索值得进入主题研究
+  -> 主控 Agent 输出每日市场雷达
 ```
 
-## 4. 输出验收规则
+### 5.4 每周复盘流程
+
+```text
+主控 Agent 明确本周复盘范围
+  -> Friday 汇总本周主题、公司、财报、公告、风险和观察池变化
+  -> 主控 Agent 复核重点变化和结论置信度
+  -> 主控 Agent 输出每周投资研究周报
+```
+
+## 6. 输出验收规则
 
 任何正式研究输出必须通过以下检查：
 
@@ -215,7 +253,7 @@ Friday
 7. 是否列出人工复核问题；
 8. 是否避免直接给出买卖建议。
 
-## 5. 观察池进入规则
+## 7. 观察池进入规则
 
 只有满足以下条件，才能建议进入观察池：
 
