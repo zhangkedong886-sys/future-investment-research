@@ -1,0 +1,88 @@
+score_total: 100
+
+categories:
+  industry_cycle:
+    name: 行业景气度
+    points: 20
+    items:
+      - name: 行业是否处于上升周期
+        points: 5
+      - name: 是否有明确需求增长
+        points: 5
+      - name: 是否存在供需缺口
+        points: 5
+      - name: 是否具备长期成长空间
+        points: 5
+  fundamentals:
+    name: 公司基本面
+    points: 25
+    items:
+      - name: 收入增长质量
+        points: 5
+      - name: 利润增长质量
+        points: 5
+      - name: 毛利率和净利率变化
+        points: 5
+      - name: 现金流质量
+        points: 5
+      - name: 财务安全性
+        points: 5
+  moat:
+    name: 竞争优势
+    points: 15
+    items:
+      - name: 技术壁垒
+        points: 4
+      - name: 客户资源
+        points: 3
+      - name: 成本优势
+        points: 3
+      - name: 品牌或渠道优势
+        points: 2
+      - name: 管理层能力
+        points: 3
+  valuation:
+    name: 估值吸引力
+    points: 15
+    items:
+      - name: 当前估值是否合理
+        points: 5
+      - name: 相对历史估值是否便宜
+        points: 3
+      - name: 相对同行是否有优势
+        points: 3
+      - name: 是否存在业绩上修空间
+        points: 4
+  expectation_gap:
+    name: 预期差
+    points: 15
+    items:
+      - name: 市场是否尚未充分认知
+        points: 5
+      - name: 财报是否可能超预期
+        points: 4
+      - name: 行业数据是否领先于股价表现
+        points: 3
+      - name: 是否存在催化剂
+        points: 3
+  risk_control:
+    name: 风险控制
+    points: 10
+    items:
+      - name: 估值回撤风险
+        points: 2
+      - name: 行业周期风险
+        points: 2
+      - name: 政策风险
+        points: 2
+      - name: 公司治理风险
+        points: 2
+      - name: 财务造假或信息不透明风险
+        points: 2
+
+rating:
+  S: 85-100
+  A: 75-84
+  B: 65-74
+  C: 50-64
+  D: 0-49

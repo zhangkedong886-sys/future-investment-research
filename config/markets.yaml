@@ -1,0 +1,28 @@
+markets:
+  us:
+    name: 美股
+    exchanges:
+      - NASDAQ
+      - NYSE
+      - AMEX
+    priority: high
+  hk:
+    name: 港股
+    exchanges:
+      - HKEX Main Board
+      - HKEX GEM
+    priority: high
+  cn:
+    name: A 股
+    exchanges:
+      - SSE
+      - SZSE
+      - BSE
+    priority: high
+
+research_style:
+  primary: 价值投资和产业趋势投资
+  excluded:
+    - 短线交易
+    - 自动买卖
+    - 荐股结论

@@ -1,0 +1,22 @@
+watchlist_types:
+  core:
+    name: 核心观察池
+    description: 已完成初步研究，值得持续跟踪
+  earnings:
+    name: 财报验证池
+    description: 需要等待下一份财报验证投资逻辑
+  valuation_wait:
+    name: 估值等待池
+    description: 公司不错，但当前估值偏贵
+  theme_leads:
+    name: 主题线索池
+    description: 主题有潜力，但公司映射尚不清晰
+
+entry_requirements:
+  - 主题逻辑清晰
+  - 公司受益路径明确
+  - 财务数据可获得
+  - 估值数据可复核
+  - 未发现高等级黑天鹅事件
+  - 数据完整性评分不低于 60
+  - 已列出人工复核问题

@@ -1,0 +1,59 @@
+source_priority:
+  tier_1:
+    description: 财务和公告结论优先来源
+    sources:
+      - SEC EDGAR
+      - 港交所披露易
+      - 巨潮资讯
+      - 上交所公告
+      - 深交所公告
+      - 北交所公告
+      - 公司官网 Investor Relations
+  tier_2:
+    description: 市场、行业和交易数据来源
+    sources:
+      - Yahoo Finance
+      - Nasdaq
+      - TradingView
+      - AkShare
+      - Tushare
+      - 东方财富
+      - 同花顺
+      - 雪球
+      - Wind
+      - Choice
+      - iFinD
+  tier_3:
+    description: 新闻、行业和研究信息来源
+    sources:
+      - Reuters
+      - Bloomberg
+      - CNBC
+      - WSJ
+      - Financial Times
+      - SemiAnalysis
+      - TrendForce
+      - 集邦咨询
+      - 财新
+      - 第一财经
+      - 证券时报
+  tier_4:
+    description: 情绪和线索来源，不能单独作为投资结论依据
+    sources:
+      - X / Twitter
+      - Reddit
+      - YouTube
+      - Seeking Alpha
+      - StockTwits
+      - 雪球
+      - 东方财富股吧
+      - 知乎
+      - Bilibili
+      - 微信公众号
+
+minimum_cross_check:
+  financial_data: 至少 2 个来源，优先官方公告
+  valuation_data: 至少 2-3 个来源
+  industry_price: 至少 2 个行业来源
+  market_news: 至少 2 个媒体或官方来源
+  sentiment_data: 至少 2 个社区或平台来源
