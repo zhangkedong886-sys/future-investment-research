@@ -60,3 +60,20 @@
 2. 将澜起科技从核心观察池候选推进为核心观察池；
 3. 当前评分 77，数据完整性评分 83，结论置信度中高；
 4. 下一步建议做沪电股份或中际旭创单公司深度报告。
+
+继续收束半导体/算力研究线，完成完整交付物：
+
+1. 新增 `reports/final/semiconductor-ai-compute-complete-report-2026-2028.md`；
+2. 新增 `output/semiconductor-ai-compute-complete-report-2026-2028.html`；
+3. 将沪电股份、中际旭创推进为核心观察池；
+4. 将北方华创、长电科技列入重点观察池；
+5. 将通富微电、佰维存储、雅克科技列入财报验证池；
+6. 后续进入月度跟踪和 2026 半年报复盘阶段。
+
+根据用户反馈，原 HTML 和总报告仍偏摘要化，继续升级为 README 标准 V2 正式版：
+
+1. 新增 `reports/final/semiconductor-ai-compute-complete-report-2026-2028-v2.md`；
+2. 新增 `output/semiconductor-ai-compute-complete-report-2026-2028-v2.html`；
+3. 补齐 MLCC、电源、散热、连接器等算力硬件配套环节；
+4. 补齐供需变化、公司映射、财务验证、估值复核框架、风险和观察池规则；
+5. V2 数据完整性评分 86，结论置信度中高。
