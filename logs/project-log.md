@@ -77,3 +77,12 @@
 3. 补齐 MLCC、电源、散热、连接器等算力硬件配套环节；
 4. 补齐供需变化、公司映射、财务验证、估值复核框架、风险和观察池规则；
 5. V2 数据完整性评分 86，结论置信度中高。
+
+继续根据用户要求，基于 README 全部产业范围生成全产业带地图：
+
+1. 新增 `reports/final/future-industry-global-core-stocks-report-2026.md`；
+2. 新增 `output/future-industry-global-core-stocks-report-2026.html`；
+3. 新增 `tasks/theme-global-industry-map.md`；
+4. 覆盖 AI 算力、半导体、电力设备、智能汽车、机器人、新能源、创新药、医疗器械、出海品牌、军工、先进制造、SaaS、金融科技、数字资产等产业带；
+5. 映射 A 股、港股、美股核心股票；
+6. 标记该报告为全产业观察池地图，后续需要分行业做深度估值复核。
