@@ -45,3 +45,11 @@
 2. 新增 `tasks/theme-semiconductor-ai-compute.md`；
 3. 将主题拆成 AI 存储、先进封装、国产算力补链三条后续研究线；
 4. 明确下一步优先做 8 家代表公司的公司级复核。
+
+继续完成第一批公司级初筛复核：
+
+1. 新增 `reports/companies/semiconductor-ai-compute-first-batch-v1.md`；
+2. 将澜起科技、中际旭创、沪电股份列为核心观察池候选；
+3. 将长电科技列为重点观察池方向；
+4. 将通富微电列入财报验证池；
+5. 下一步建议优先做澜起科技单公司深度报告。
