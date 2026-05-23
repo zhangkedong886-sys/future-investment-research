@@ -19,3 +19,20 @@
 3. 初筛候选公司；
 4. 做数据质量复核；
 5. 更新观察池。
+
+## 2026-05-23
+
+根据用户要求，暂停 Friday / Hermes / 多 Agent 并行协作，项目后续默认由 Sunday / Codex 直接推进。
+
+完成：
+
+1. 更新 `AGENTS.md`、`PROJECT_CONTEXT.md`、`README.md`、`tasks/current-focus.md`；
+2. 将 `agents/friday.md` 改为暂停使用说明；
+3. 生成可控核聚变主题研究 V1：`reports/themes/controlled-fusion-v1.md`；
+4. 新增可控核聚变主题任务卡：`tasks/theme-controlled-fusion.md`。
+
+可控核聚变 V1 当前结论：
+
+1. 进入主题线索池；
+2. 暂不进入高优先级公司观察池；
+3. 下一步优先核验 A 股候选公司的聚变收入占比、订单金额和公告真实性。

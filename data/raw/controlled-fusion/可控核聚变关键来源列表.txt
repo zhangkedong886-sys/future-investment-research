@@ -1,0 +1,42 @@
+可控核聚变研究 V1 — 10 个关键公开来源核验清单
+生成时间：2026-05-23
+
+1. ITER Organization（ITER国际组织官网）
+   链接：https://www.iter.org/
+   核验事实：ITER国际热核聚变实验堆建设进度、技术参数、科学目标及国际合作动态；全球最大托卡马克，位于法国卡达拉舍。
+
+2. EUROfusion（欧洲核聚变联合体）
+   链接：https://www.eurofusion.org/
+   核验事实：运营JET（欧洲联合环），全球唯一可运行氘氚聚变实验的装置；2021年JET实现59兆焦耳聚变能量输出世界纪录。
+
+3. 中国科学院等离子体物理研究所（ASIPP）
+   链接：http://www.ipp.cas.cn/
+   核验事实：运营EAST全超导托卡马克（"中国太阳"）；2023年实现403秒高约束模式等离子体运行世界纪录；负责CFETR（中国聚变工程实验堆）设计。
+
+4. LLNL National Ignition Facility（美国国家点火装置）
+   链接：https://lasers.llnl.gov/
+   核验事实：全球最大惯性约束聚变激光装置（192束激光）；2022年12月首次实现"聚变点火"（1.5倍增益）；2023-2024年多次复现。
+
+5. Commonwealth Fusion Systems（CFS）
+   链接：https://cfs.energy/
+   核验事实：MIT衍生私营聚变公司；SPARC紧凑型托卡马克采用高温超导磁体；2021年成功测试20特斯拉HTS磁体。
+
+6. Helion Energy
+   链接：https://www.helionenergy.com/
+   核验事实：场反转配置（FRC）路线先驱；2023年5月与微软签署全球首份聚变电力购电协议；第七代原型机Polaris在建。
+
+7. Fusion Industry Association（聚变工业协会）
+   链接：https://www.fusionindustryassociation.org/
+   核验事实：代表全球私营聚变企业的行业组织；年度《全球聚变产业报告》追踪投资与公司数量；2024年报告显示全球聚变私营投资超71亿美元。
+
+8. TAE Technologies
+   链接：https://www.tae.com/
+   核验事实：采用场反转配置（FRC）+ 氢硼（p-B11）先进燃料路线；Norman装置已实现超7500万摄氏度等离子体温度。
+
+9. IAEA Fusion Portal（国际原子能机构核聚变专题）
+   链接：https://www.iaea.org/topics/fusion
+   核验事实：维护全球聚变装置数据库（FusDIS）、核聚变原子分子数据（AMBDAS）；发布《世界核聚变展望》等年度报告。
+
+10. Nuclear Fusion（核聚变顶级学术期刊，IOP出版）
+   链接：https://iopscience.iop.org/journal/0029-5515
+   核验事实：IAEA主办、IOP出版的核聚变领域旗舰学术期刊；发表ITER、JET、EAST、NIF等全球主要聚变装置的突破性研究成果论文。
