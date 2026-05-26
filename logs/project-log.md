@@ -109,3 +109,11 @@
 4. 按 AI 搜索、AI 编程、企业 Agent、AI 医疗法律、AI 内容、AI 个人助理 / Agent OS 拆解应用层机会；
 5. 建立 OpenAI、Anthropic、Cursor、Perplexity、Harvey、Abridge、Sierra、DeepSeek 生态、月之暗面、智谱、MiniMax 等未上市公司线索池；
 6. 明确该主题进入主题观察池，但暂不直接进入股票核心观察池，后续需要补 ARR、留存、企业合同、融资估值、推理成本和监管风险复核。
+
+根据用户要求，将公开网页从单一 AI 应用层专题扩展为全产业带综合报告：
+
+1. 新增 `reports/final/future-next-leaders-complete-report-2026.md`；
+2. 新增 `docs/index.html` 作为 GitHub Pages 首页；
+3. 新增 `output/future-next-leaders-complete-report-2026.html` 作为本地跳转入口；
+4. 综合覆盖 AI 算力、半导体设备与先进封装、AI 数据中心电力液冷、AI 应用、智能汽车与机器人、创新药出海、出海制造、端侧 AI、数字资产基础设施；
+5. 暂停 GitHub 发布动作，先完成内容范围修正；仓库仍未配置 GitHub 远端。
