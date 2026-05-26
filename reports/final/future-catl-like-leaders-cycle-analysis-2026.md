@@ -1,12 +1,14 @@
 # 未来 3-10 年“宁德时代式”行业龙头判断备忘
 
 更新时间：2026-05-26  
-研究范围：A 股、港股、美股；半导体、AI 算力、电力基础设施、智能汽车、机器人、创新药、出海制造与数字资产基础设施。  
+研究范围：A 股、港股、美股、未上市公司线索；半导体、AI 算力、电力基础设施、AI 应用、智能汽车、机器人、创新药、出海制造与数字资产基础设施。  
 输出边界：本文件为产业研究备忘，不构成证券推荐、买卖建议或仓位建议。
 
 ## 一、先给结论
 
-如果把“宁德时代式龙头”定义为：在一个十年级别产业周期中，依靠技术、成本、客户绑定和规模效应穿越行业波动，并最终成为全球或区域产业链核心定价者，那么未来最值得跟踪的方向不是单一热点，而是以下五条主线：
+如果把“宁德时代式龙头”定义为：在一个十年级别产业周期中，依靠技术、成本、客户绑定和规模效应穿越行业波动，并最终成为全球或区域产业链核心定价者，那么未来最值得跟踪的方向不是单一热点，而是“基建层”和“应用层”两类主线。
+
+基建层的五条主线：
 
 1. **AI 算力基础设施与半导体国产替代**：3-5 年最确定，10 年仍有空间，但当前部分标的估值已较高。
 2. **AI 数据中心电力、液冷与电网设备**：更像“卖铲子”的基础设施龙头，需求来自算力扩张和电气化叠加。
@@ -14,14 +16,18 @@
 4. **中国创新药出海**：可能出现中国版全球创新药龙头，但波动和失败率显著高于制造业。
 5. **全球化先进制造与品牌出海**：会出大公司，但要成为“宁德时代式”龙头，需要证明全球渠道、品牌、供应链和利润率能同时成立。
 
+应用层需要单独加入第六条主线：
+
+6. **AI 原生应用与 Agent 工作流平台**：AI 基建完成后，最可能出现类似互联网时代 BAT 的应用型平台。这个方向很多核心公司可能目前还没有上市，但已经在 AI 搜索、AI 编程、企业 Agent、医疗法律垂直应用、内容生成和个人助理入口上出现苗头。
+
 我的排序是：
 
 ```text
 3-5 年确定性：
-半导体设备 / AI 算力硬件 > 数据中心电力液冷 > 创新药出海 > 智能汽车零部件 > 机器人
+半导体设备 / AI 算力硬件 > 数据中心电力液冷 > AI 编程和企业 Agent > 创新药出海 > 智能汽车零部件 > 机器人
 
 5-10 年弹性：
-机器人 > 创新药出海 > AI 算力基础设施 > 电力基础设施 > 全球化先进制造
+AI 应用入口 / Agent 操作系统 > 机器人 > 创新药出海 > AI 算力基础设施 > 电力基础设施 > 全球化先进制造
 ```
 
 ## 二、“宁德时代式龙头”的判断标准
@@ -187,6 +193,59 @@ Morgan Stanley 对人形机器人长期市场空间的判断非常激进，认�
 
 结论：出海制造会有赢家，但要成为“宁德时代式”十倍龙头，需要具备全球品类扩张能力，而不是只在一个细分消费品类中领先。
 
+### 6. AI 原生应用与 Agent 工作流平台
+
+如果只看 AI 基建，会漏掉下一阶段最大的变量。历史上，中国大基建、PC 互联网、移动互联网完成基础设施后，真正跑出来的大市值公司往往是应用层平台：搜索、社交、电商、支付、本地生活、内容平台和企业软件。
+
+AI 也很可能走类似路径。算力、模型、数据中心、电力和网络只是底座；当推理成本下降、模型能力稳定、企业和个人形成使用习惯后，最大的公司可能来自应用层入口，而不是只来自基建层。
+
+这里要重点看六类入口：
+
+- AI 搜索与答案入口；
+- AI 编程与软件生产入口；
+- AI 企业 Agent 和业务流程入口；
+- AI 医疗、法律、金融等高价值垂直应用；
+- AI 内容生成与娱乐平台；
+- AI 个人助理和 Agent 操作系统。
+
+代表性观察公司：
+
+| 方向 | 类比互联网时代 | 当前苗头公司 | 判断 |
+| --- | --- | --- | --- |
+| AI 搜索 / 答案入口 | 百度 / Google | Perplexity、OpenAI Search、Google Gemini | 有机会成为新搜索入口，但会与底层模型大厂正面竞争 |
+| AI 办公 / 编程入口 | Office / GitHub / Atlassian | Cursor、Claude Code、GitHub Copilot、Notion AI | 目前收入和付费意愿最清晰的 AI 应用方向之一 |
+| AI 企业 Agent | Salesforce / SAP / 用友 | Sierra、Decagon、Intercom、Salesforce Agentforce | 客服、销售、财务、法务等流程自动化可能率先兑现 |
+| AI 医疗 / 法律 / 金融垂直应用 | 垂直 SaaS 平台 | Harvey、Abridge、Hippocratic AI、Hebbia | 客单价高、价值明确，但监管和交付复杂 |
+| AI 内容生产 | Adobe / YouTube / 抖音 | Midjourney、Runway、ElevenLabs、Suno、HeyGen | 用户需求强，但底层模型同质化和版权风险较高 |
+| AI 个人助理 / Agent OS | 微信 / 浏览器 / 手机桌面 | ChatGPT、Claude、Gemini、Manus 类产品 | 10 年想象力最大，核心是能否成为日常入口 |
+| 中国 AI 原生应用 | 百度 / 腾讯 / 阿里早期生态 | DeepSeek 生态、月之暗面、智谱、MiniMax、阶跃星辰、百川 | 需要跟踪用户留存、付费、企业部署和生态扩展 |
+
+我的判断是：
+
+```text
+3-5 年收入兑现：
+AI 编程 / 软件生产工具
+> AI 企业 Agent / 客服销售财务法务自动化
+> AI 搜索与个人决策入口
+> AI 医疗法律等高价值垂直应用
+> AI 内容生成与娱乐
+> AI 教育 / 陪伴 / 个人消费应用
+
+5-10 年平台弹性：
+AI 个人超级助理 / Agent 操作系统
+> AI 企业操作系统
+> AI 搜索与交易入口
+> AI 医疗平台
+> AI 软件生产平台
+> AI 内容娱乐平台
+```
+
+AI 应用层与 AI 基建层的区别是：基建层看资本开支、供需缺口、硬件瓶颈和国产替代；应用层看用户入口、工作流迁移、付费转化、数据闭环和生态扩展。
+
+这个方向最像“AI 时代 BAT”的地方在于：一旦某个产品成为用户每天打开的第一入口，它就不只是工具，而会变成分发平台、交易入口和数据网络。未来真正的大公司可能现在还没上市，所以不能只用 A 股、港股、美股上市公司框架筛选。
+
+结论：AI 应用层应从“主题线索”提升为本项目的一条独立核心研究线。它不替代半导体和电力基建，而是接在基建完成后的第二阶段机会。
+
 ## 四、我会重点跟踪的“下一代龙头池”
 
 ### 第一梯队：最接近“宁德时代式”的产业位置
@@ -198,12 +257,14 @@ Morgan Stanley 对人形机器人长期市场空间的判断非常激进，认�
 | 数据中心电力液冷 | 英维克、申菱环境、思源电气、阳光电源 | Vertiv、Eaton、Schneider、GE Vernova | 算力扩张带来电力和冷却刚需 |
 | 创新药出海 | 百济神州、康方生物、信达生物、恒瑞医药 | Eli Lilly、Novo Nordisk、Merck | 中国研发资产全球化正在加速 |
 | 机器人零部件 | 三花智控、拓普集团、汇川技术、绿的谐波 | Tesla、Rockwell、Siemens | 10 年空间大，短期看零部件兑现 |
+| AI 应用入口 | 百度、阿里、腾讯、金山办公、科大讯飞、商汤、第四范式、DeepSeek 生态、月之暗面、智谱、MiniMax | OpenAI、Anthropic、Perplexity、Cursor、Harvey、Abridge、Sierra、Midjourney、Runway、ElevenLabs、Suno | 基建完成后的应用平台机会，很多核心标的尚未上市 |
 
 ### 第二梯队：可能出大公司，但需要更多验证
 
 | 方向 | 核心观察 | 需要验证 |
 | --- | --- | --- |
 | 端侧 AI 与消费电子 | 小米、立讯、歌尔、苹果、高通 | AI 手机 / AI 眼镜是否形成真实换机周期 |
+| AI 原生应用 | Cursor、Perplexity、Harvey、Abridge、Sierra、Manus 类产品、DeepSeek 生态、月之暗面、智谱、MiniMax | 用户留存、付费转化、企业合同、模型成本、是否形成入口 |
 | 低空经济与无人系统 | 中无人机、航天电子、部分军工电子公司 | 政策、空域、订单和商业模式 |
 | 数字资产基础设施 | Coinbase、Circle、Robinhood、港股金融科技平台 | 监管稳定性、交易周期、稳定币真实支付场景 |
 | 核聚变和新型能源 | 尚未形成清晰上市公司主线 | 商业化时间过长，现阶段更适合主题跟踪 |
@@ -222,6 +283,9 @@ Morgan Stanley 对人形机器人长期市场空间的判断非常激进，认�
 4. **海外龙头很多已经是“现任宁德时代”，不是“下一代宁德时代”**  
    NVIDIA、TSMC、ASML、Eli Lilly、Novo Nordisk 已经是全球龙头，继续增长空间存在，但十倍赔率通常低于早中期公司。
 
+5. **AI 应用层最大的风险是入口被底层模型平台吞并**  
+   很多 AI 应用早期增长很快，但如果没有数据闭环、工作流绑定、行业交付能力或分发优势，可能被 OpenAI、Google、Microsoft、Anthropic、Meta 等底层平台直接覆盖。
+
 ## 六、下一步研究建议
 
 后续应按三个专题继续拆：
@@ -235,14 +299,18 @@ Morgan Stanley 对人形机器人长期市场空间的判断非常激进，认�
 3. **创新药出海专题**  
    重点比较百济神州、康方生物、信达生物、恒瑞医药、石药集团、中国生物制药，并单独跟踪授权交易的首付款、里程碑、权益区域和临床阶段。
 
+4. **AI 应用层潜在 BAT 专题**  
+   重点跟踪 OpenAI、Anthropic、Perplexity、Cursor、Harvey、Abridge、Sierra、Decagon、Midjourney、Runway、ElevenLabs、Suno、HeyGen、DeepSeek 生态、月之暗面、智谱、MiniMax、阶跃星辰、百川、Manus 类产品。该专题需要单独建立“未上市公司线索池”，不能只按股票池研究。
+
 ## 七、数据完整性和置信度
 
 | 项目 | 评分 |
 | --- | --- |
-| 产业趋势数据完整性 | 80 / 100 |
+| 产业趋势数据完整性 | 82 / 100 |
 | 公司层面财务估值完整性 | 55 / 100 |
+| AI 应用层未上市公司数据完整性 | 45 / 100 |
 | 结论置信度 | 中高 |
-| 需要人工复核 | 具体公司最新估值、盈利预测、订单真实性、最新公告和财报 |
+| 需要人工复核 | 具体公司最新估值、盈利预测、订单真实性、最新公告、财报；AI 应用公司的 ARR、用户留存、融资估值和真实合同 |
 
 本备忘可以用于确定后续专题优先级，但不能直接用于单公司买卖判断。进入观察池前，需要对每家公司补充最新财报、估值分位、订单结构、客户集中度、现金流和风险事件。
 
@@ -257,3 +325,7 @@ Morgan Stanley 对人形机器人长期市场空间的判断非常激进，认�
 - China Daily, “Biopharma sector surges on innovation”, 2026-04-02: https://www.chinadaily.com.cn/a/202604/02/WS69cdc472a310d6866eb41540.html
 - Caixin Global, “Chinese Drugmakers Strike Record $136 Billion in Cross-Border Licensing Deals”, 2026-01-14: https://www.caixinglobal.com/2026-01-14/chinese-drugmakers-strike-record-136-billion-in-cross-border-licensing-deals-102403540.html
 - Vertiv, “Vertiv Expects Powering Up for AI, Digital Twins and Adaptive Liquid Cooling to Shape Data Centre Design and Operations”, 2026-01-08: https://www.vertiv.com/en-emea/about/news-and-insights/news-releases/2026/vertiv-expects-powering-up-for-ai-digital-twins-and-adaptive-liquid-cooling-to-shape-data-center-design-and-operations/
+- McKinsey, “The end of ERP as we know it: Five ways AI is disrupting ERP”: https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/the-end-of-erp-as-we-know-it-five-ways-ai-is-disrupting-erp
+- Comscore, “AI Assistants Head into 2026 on a High Note”, 2026-01: https://www.comscore.com/Insights/Press-Releases/2026/1/AI-Assistants-Head-into-2026-on-a-High-Note
+- The Information, “AI-Native Startups Double Annualized Revenue to $30 Billion in Seven Months”: https://www.theinformation.com/newsletters/ai-agenda/ai-native-startups-double-annualized-revenue-30-billion-seven-months
+- McKinsey, “Enterprise AI transformation from strategy to scale”: https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/mckinsey-and-wonderful-team-up-to-deliver-enterprise-ai-transformation-from-strategy-to-scale
