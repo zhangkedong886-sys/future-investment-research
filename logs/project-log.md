@@ -100,3 +100,12 @@
 2. 新增 AI 原生应用与 Agent 工作流平台章节；
 3. 将 AI 搜索、AI 编程、企业 Agent、医疗法律垂直应用、内容生成、个人助理 / Agent OS 纳入候选方向；
 4. 明确后续新增“AI 应用层潜在 BAT 专题”，并需要单独建立未上市公司线索池。
+
+继续完成 AI 应用层潜在 BAT 专题报告：
+
+1. 新增 `reports/final/ai-application-layer-potential-bat-report-2026.md`；
+2. 新增 `output/ai-application-layer-potential-bat-report-2026.html`；
+3. 新增 `watchlist/ai_application_private_watchlist.md`；
+4. 按 AI 搜索、AI 编程、企业 Agent、AI 医疗法律、AI 内容、AI 个人助理 / Agent OS 拆解应用层机会；
+5. 建立 OpenAI、Anthropic、Cursor、Perplexity、Harvey、Abridge、Sierra、DeepSeek 生态、月之暗面、智谱、MiniMax 等未上市公司线索池；
+6. 明确该主题进入主题观察池，但暂不直接进入股票核心观察池，后续需要补 ARR、留存、企业合同、融资估值、推理成本和监管风险复核。

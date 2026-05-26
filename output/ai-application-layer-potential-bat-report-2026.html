@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 应用层潜在 BAT 研究报告</title>
+  <style>
+    :root{--bg:#f6f7f9;--panel:#fff;--text:#1b2430;--muted:#647084;--line:#d9dee7;--blue:#2457a6;--green:#1f7a5c;--amber:#9b6a00;--red:#9a3412}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;line-height:1.68}
+    header{background:#111827;color:white;padding:42px 28px 34px}.wrap{max-width:1220px;margin:0 auto}h1{margin:0 0 10px;font-size:34px;line-height:1.18}.subtitle{color:#cbd5e1;max-width:980px}
+    nav{position:sticky;top:0;z-index:10;background:white;border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:16px;overflow-x:auto;white-space:nowrap;padding:12px 28px}nav a{color:var(--blue);text-decoration:none;font-size:14px}
+    main{padding:28px}section{max-width:1220px;margin:0 auto 20px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px}h2{margin:0 0 16px;font-size:24px}h3{margin:22px 0 10px;font-size:18px}
+    table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:14px}th,td{border:1px solid var(--line);padding:10px;vertical-align:top}th{background:#f0f3f7;text-align:left}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{border:1px solid var(--line);border-radius:8px;background:#fbfcfe;padding:14px}.card h3{margin-top:0}
+    .tag{display:inline-block;border-radius:999px;padding:2px 8px;font-size:12px;background:#e8eef8;color:var(--blue)}.green{background:#e8f4ef;color:var(--green)}.amber{background:#fff4d6;color:var(--amber)}.red{background:#fff0e8;color:var(--red)}
+    .flow{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre;overflow-x:auto;background:#111827;color:#d1fae5;border-radius:8px;padding:16px}
+    .note{border-left:4px solid var(--blue);background:#eef4ff;padding:12px 14px;color:#243b61}.risk{border-left-color:var(--red);background:#fff7ed;color:#7c2d12}
+    footer{text-align:center;color:var(--muted);padding:32px}@media(max-width:900px){header,main{padding-left:16px;padding-right:16px}section{padding:18px}h1{font-size:26px}.grid{grid-template-columns:1fr}table{font-size:13px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><h1>AI 应用层潜在 BAT 研究报告</h1><div class="subtitle">基建完成后的下一代平台公司。信息更新时间：2026-05-26。本报告用于个人研究辅助，不构成投资建议。</div></div></header>
+  <nav><div class="wrap"><a href="#summary">总览</a><a href="#logic">核心逻辑</a><a href="#chain">产业链</a><a href="#rank">方向排序</a><a href="#companies">线索池</a><a href="#metrics">验证指标</a><a href="#risk">风险</a><a href="#next">后续任务</a></div></nav>
+  <main>
+    <section id="summary">
+      <h2>1. 总结论</h2>
+      <div class="note">AI 基建不是终局。算力、模型、数据中心、电力和网络完成后，最大的应用层机会会落在用户入口、企业工作流、行业数据闭环和交易决策场景。</div>
+      <div class="grid">
+        <div class="card"><h3>3-5 年收入兑现</h3><p>AI 编程、企业 Agent、AI 搜索、医疗法律垂直应用。</p><span class="tag green">优先</span></div>
+        <div class="card"><h3>5-10 年平台弹性</h3><p>AI 个人助理、Agent OS、企业操作系统、搜索交易入口。</p><span class="tag amber">长期</span></div>
+        <div class="card"><h3>研究方法</h3><p>未上市公司不能按股票池研究，需要用 ARR、留存、合同、融资估值和模型成本跟踪。</p><span class="tag">线索池</span></div>
+      </div>
+      <div class="flow">AI 基建
+  -> 推理成本下降、模型能力稳定、用户习惯形成
+  -> 应用入口迁移
+  -> 工作流和交易场景沉淀
+  -> 平台型公司出现</div>
+    </section>
+
+    <section id="logic">
+      <h2>2. 核心逻辑</h2>
+      <table>
+        <thead><tr><th>入口类型</th><th>代表场景</th><th>平台价值</th></tr></thead>
+        <tbody>
+          <tr><td>信息入口</td><td>搜索、问答、知识总结</td><td>替代搜索引擎和内容分发</td></tr>
+          <tr><td>工作入口</td><td>IDE、Office、企业协作、项目管理</td><td>占用高频工作时间</td></tr>
+          <tr><td>流程入口</td><td>客服、销售、财务、法务、人事</td><td>直接影响企业成本和收入</td></tr>
+          <tr><td>行业入口</td><td>医疗、法律、金融、教育</td><td>高客单价和行业数据壁垒</td></tr>
+          <tr><td>内容入口</td><td>图像、视频、音乐、语音、虚拟人</td><td>改变内容生产和分发</td></tr>
+          <tr><td>个人入口</td><td>AI 助理、Agent OS、浏览器、手机系统</td><td>可能成为下一代超级 App</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="chain">
+      <h2>3. 产业链拆解</h2>
+      <table>
+        <thead><tr><th>层级</th><th>环节</th><th>代表公司</th></tr></thead>
+        <tbody>
+          <tr><td>上游</td><td>基础模型、云、数据、开发框架</td><td>OpenAI、Anthropic、Google、Meta、xAI、DeepSeek、智谱、月之暗面、MiniMax、阿里云、腾讯云、AWS、Azure</td></tr>
+          <tr><td>中游</td><td>AI 工作台、Agent 平台、开发者平台、企业知识平台</td><td>ChatGPT、Claude、Gemini、Cursor、GitHub Copilot、Salesforce Agentforce、Glean、Hebbia</td></tr>
+          <tr><td>下游</td><td>搜索、编程、客服、法律、医疗、内容、教育、陪伴</td><td>Perplexity、Harvey、Abridge、Sierra、Decagon、Midjourney、Runway、ElevenLabs、Suno、HeyGen、Character.AI</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="rank">
+      <h2>4. 方向排序</h2>
+      <table>
+        <thead><tr><th>排序</th><th>3-5 年收入兑现</th><th>主要风险</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>AI 编程 / 软件生产</td><td>被 GitHub、Microsoft、OpenAI、Anthropic 吞并入口</td></tr>
+          <tr><td>2</td><td>企业 Agent</td><td>交付周期长，定制化重，可靠性要求高</td></tr>
+          <tr><td>3</td><td>AI 搜索 / 决策入口</td><td>流量成本、版权、广告模式和巨头竞争</td></tr>
+          <tr><td>4</td><td>AI 医疗 / 法律</td><td>监管、责任归属、采购周期和验证</td></tr>
+          <tr><td>5</td><td>AI 内容生成</td><td>版权、同质化、付费稳定性</td></tr>
+          <tr><td>6</td><td>AI 教育 / 陪伴</td><td>付费深度、监管和留存</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="companies">
+      <h2>5. 代表公司与线索池</h2>
+      <h3>未上市核心线索</h3>
+      <table>
+        <thead><tr><th>公司</th><th>方向</th><th>当前苗头</th><th>风险</th></tr></thead>
+        <tbody>
+          <tr><td>OpenAI</td><td>通用入口 / Agent / 搜索</td><td>ChatGPT 已成为全球 AI 入口之一</td><td>算力成本、治理、监管</td></tr>
+          <tr><td>Anthropic</td><td>企业 AI / Claude / 编程</td><td>企业和开发者粘性强</td><td>平台竞争、模型成本</td></tr>
+          <tr><td>Cursor</td><td>AI 编程</td><td>开发者付费意愿强</td><td>GitHub Copilot、Claude Code 竞争</td></tr>
+          <tr><td>Perplexity</td><td>AI 搜索</td><td>产品心智清晰</td><td>版权、商业模式、巨头竞争</td></tr>
+          <tr><td>Harvey</td><td>AI 法律</td><td>法律行业客户价值高</td><td>合规和结果可靠性</td></tr>
+          <tr><td>Abridge</td><td>AI 医疗文书</td><td>医疗文书刚需明确</td><td>医疗合规、采购周期</td></tr>
+          <tr><td>Sierra / Decagon</td><td>企业 Agent</td><td>客服和销售 ROI 清晰</td><td>定制化交付和大厂竞争</td></tr>
+          <tr><td>Midjourney / Runway / ElevenLabs / Suno</td><td>内容生成</td><td>图像、视频、语音、音乐生成代表产品</td><td>版权和同质化</td></tr>
+        </tbody>
+      </table>
+      <h3>已上市相关观察</h3>
+      <table>
+        <thead><tr><th>市场</th><th>公司</th><th>代码</th><th>AI 应用位置</th></tr></thead>
+        <tbody>
+          <tr><td>美股</td><td>Microsoft</td><td>MSFT</td><td>Copilot、GitHub、Azure、Office</td></tr>
+          <tr><td>美股</td><td>Alphabet</td><td>GOOGL</td><td>Gemini、搜索、YouTube、云、Android</td></tr>
+          <tr><td>美股</td><td>Meta</td><td>META</td><td>Llama、AI 眼镜、社交分发</td></tr>
+          <tr><td>美股</td><td>Salesforce / ServiceNow / Adobe</td><td>CRM / NOW / ADBE</td><td>企业 Agent、流程自动化、创意工具</td></tr>
+          <tr><td>港股</td><td>腾讯 / 阿里 / 百度 / 金山办公</td><td>0700.HK / 9988.HK / 9888.HK / 3888.HK</td><td>中国 AI 应用入口和办公场景</td></tr>
+          <tr><td>A 股 / 港股</td><td>科大讯飞 / 第四范式 / 商汤 / 万兴科技</td><td>002230 / 6682.HK / 0020.HK / 300624</td><td>行业 AI、企业 AI、内容工具</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="metrics">
+      <h2>6. 关键验证指标</h2>
+      <table>
+        <thead><tr><th>指标</th><th>为什么重要</th></tr></thead>
+        <tbody>
+          <tr><td>ARR / 收入增速</td><td>区分真实商业化和流量热度</td></tr>
+          <tr><td>净收入留存率</td><td>判断是否嵌入工作流</td></tr>
+          <tr><td>DAU / MAU / 留存</td><td>判断是否成为入口</td></tr>
+          <tr><td>付费转化率</td><td>判断消费 AI 商业化能力</td></tr>
+          <tr><td>企业合同金额</td><td>判断是否进入核心业务流程</td></tr>
+          <tr><td>推理成本占收入比例</td><td>判断毛利率压力</td></tr>
+          <tr><td>数据闭环和模型依赖度</td><td>判断护城河和被替代风险</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="risk">
+      <h2>7. 风险和结论置信度</h2>
+      <div class="note risk">AI 应用层最大的风险是入口被底层模型平台吞并。缺少数据闭环、分发优势、行业交付能力或工作流绑定的应用，很可能只是短期工具。</div>
+      <table>
+        <thead><tr><th>项目</th><th>评分</th></tr></thead>
+        <tbody>
+          <tr><td>主题逻辑清晰度</td><td>88 / 100</td></tr>
+          <tr><td>产业链拆解完整性</td><td>82 / 100</td></tr>
+          <tr><td>未上市公司数据完整性</td><td>45 / 100</td></tr>
+          <tr><td>已上市公司财务估值完整性</td><td>55 / 100</td></tr>
+          <tr><td>结论置信度</td><td>中高</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="next">
+      <h2>8. 后续任务</h2>
+      <ol>
+        <li>建立未上市 AI 应用线索池。</li>
+        <li>做第一批公司卡片：OpenAI、Anthropic、Cursor、Perplexity、Harvey、Abridge、Sierra。</li>
+        <li>做中国 AI 应用专题：DeepSeek 生态、月之暗面、智谱、MiniMax、阶跃星辰、百川、豆包、夸克、腾讯元宝。</li>
+        <li>做已上市平台公司复核：Microsoft、Alphabet、Meta、Salesforce、ServiceNow、Adobe、腾讯、阿里、百度、金山办公。</li>
+      </ol>
+    </section>
+  </main>
+  <footer>主要来源：a16z、Gartner、McKinsey、Comscore、The Information、Menlo Ventures、TechCrunch。请结合 Markdown 正式报告查看完整来源链接。</footer>
+</body>
+</html>
