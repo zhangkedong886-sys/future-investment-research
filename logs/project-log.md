@@ -117,3 +117,10 @@
 3. 新增 `output/future-next-leaders-complete-report-2026.html` 作为本地跳转入口；
 4. 综合覆盖 AI 算力、半导体设备与先进封装、AI 数据中心电力液冷、AI 应用、智能汽车与机器人、创新药出海、出海制造、端侧 AI、数字资产基础设施；
 5. 暂停 GitHub 发布动作，先完成内容范围修正；仓库仍未配置 GitHub 远端。
+
+继续完成 GitHub 发布：
+
+1. 新建公开 GitHub 仓库：`https://github.com/zhangkedong886-sys/future-investment-research`；
+2. 将本地 `main` 分支推送到 `origin/main`；
+3. 配置 GitHub Pages 从 `main` 分支的 `/docs` 目录发布；
+4. 验证公开页面可访问：`https://zhangkedong886-sys.github.io/future-investment-research/`。
